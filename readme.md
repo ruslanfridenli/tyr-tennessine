@@ -1,6 +1,6 @@
-# Tyr Tennessine — Chord Weaver
+# tyr tennessine — chord weaver
 
-A chord explorer for C major: pick any of 7 diatonic degrees across 8 scales, hear C-rooted triads through Web Audio and see them on a piano-roll canvas.
+a chord explorer for c major: pick any of 7 diatonic degrees across 8 scales, hear c-rooted triads through web audio and see them on a piano-roll canvas.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A chord explorer for C major: pick any of 7 diatonic degrees across 8 scales, he
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/tyr-tennessine/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/tyr-tennessine/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A chord explorer for C major: pick any of 7 diatonic degrees across 8 scales, he
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
 - 8 scales × 7 diatonic chord degrees
-- Web Audio triad playback with octave & duration control
-- Live piano-roll visualization of chord tones
-- Auto-detected chord quality (maj/min/dim/aug)
-- Responsive canvas rendering
-- English/German interface
+- web audio triad playback with octave & duration control
+- live piano-roll visualization of chord tones
+- auto-detected chord quality (maj/min/dim/aug)
+- responsive canvas rendering
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/tyr-tennessine.git
@@ -40,26 +40,26 @@ cd tyr-tennessine
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Tyr Tennessine — Chord Weaver
+### tyr tennessine — chord weaver
 
-Ein Akkord-Explorer für C major: Alle 7 diatonischen Stufen aus 8 Tonleitern wählen, C-Akkorde über Web Audio hören und auf einem Piano-Roll-Canvas sehen.
+ein akkord-explorer für c major: alle 7 diatonischen stufen aus 8 tonleitern wählen, c-akkorde über web audio hören und auf einem piano-roll-canvas sehen.
 
-### Funktionen
+### funktionen
 
-- 8 Tonleitern × 7 diatonische Akkordstufen
-- Web-Audio-Triaden mit Oktav-/Dauer-Reglern
-- Live-Piano-Roll-Visualisierung der Akkordtöne
-- Automatische Akkordqualität (Dur/Moll/verm./überm.)
-- Responsives Canvas-Rendering
-- Englische/deutsche Oberfläche
+- 8 tonleitern × 7 diatonische akkordstufen
+- web-audio-triaden mit oktav-/dauer-reglern
+- live-piano-roll-visualisierung der akkordtöne
+- automatische akkordqualität (dur/moll/verm./überm.)
+- responsives canvas-rendering
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/tyr-tennessine.git
@@ -67,18 +67,14 @@ cd tyr-tennessine
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
